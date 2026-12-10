@@ -106,9 +106,9 @@ p:last-child { margin-bottom: 0; }
 .hero__photos { display: grid; gap: 14px; justify-items: end; }
 .hero__photos figure { margin: 0; width: 100%; }
 .hero__photos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 2px; background: var(--stone); }
-.hero__photos figcaption { font-size: .85rem; color: var(--muted); margin-top: 10px; }
-.hero__photos--two { grid-template-columns: 1fr 1fr; align-items: end; }
-.hero__photos--two figure:last-child { margin-bottom: 48px; }
+.hero__photos figcaption { font-size: .85rem; color: var(--muted); margin-top: 10px; line-height: 1.4; }
+.hero__photos figcaption b { display: block; color: var(--ink); font-weight: 600; }
+.hero__photos--two { grid-template-columns: 1fr 1fr; align-items: start; }
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; align-items: start; }
   .hero__photos { max-width: 340px; justify-items: start; }
@@ -334,12 +334,12 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--spruce); ou
     
     <figure>
       <img src="static/img/daniel.webp" alt="Portrait of Daniel Aguirre" width="900" height="1125" fetchpriority="high">
-      <figcaption>Daniel Aguirre, co-founder, coach</figcaption>
+      <figcaption><b>Daniel Aguirre</b>Co-founder, coach</figcaption>
     </figure>
     
     <figure>
       <img src="static/img/anna-placeholder.webp" alt="Portrait of Anna Reed" width="900" height="1125" loading="lazy">
-      <figcaption>Anna Reed, co-founder, coach</figcaption>
+      <figcaption><b>Anna Reed</b>Co-founder, coach</figcaption>
     </figure>
     
   </div>
